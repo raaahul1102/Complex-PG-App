@@ -5,7 +5,7 @@
   "main": "src/server.js",
   "scripts": {
     "setup": "node src/setup.js",
-    "start": "node src/server.js",
+    "start": "node init && node src/server.js",
     "cli": "node src/cli.js",
     "profile": "node src/profile.js"
   },

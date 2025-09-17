@@ -1,9 +1,7 @@
 node_modules/
 dist/
-.env
 npm-debug.log*
 .DS_Store
-.vscode/
 .history/
 logs
 *.log
@@ -13,3 +11,8 @@ yarn-error.log*
 .npm
 .node_repl_history
 coverage/
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat
